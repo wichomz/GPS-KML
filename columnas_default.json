@@ -1,0 +1,15 @@
+{
+  "Formato 1 (Lámparas)": {
+    "_activa": "configuracion nueva 2",
+    "configuracion nueva 2": [
+      "No. Lampara",
+      "Punto GPS",
+      "Estado",
+      "Contrato",
+      "Fecha de ingreso",
+      "Instalada por",
+      "Observacion",
+      "nueva"
+    ]
+  }
+}

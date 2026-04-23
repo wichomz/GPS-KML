@@ -1,0 +1,14 @@
+{
+  "config": {
+    "agrupar_por": "Contrato",
+    "colorear_por": "Estado"
+  },
+  "colores": {
+    "MALA": "#000000",
+    "BUENA": "#ffff00",
+    "754": "#ff0000",
+    "042": "#005500",
+    "365": "#da6d00",
+    "EEP": "#ffff00"
+  }
+}
